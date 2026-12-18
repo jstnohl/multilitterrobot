@@ -18,12 +18,12 @@ Manage multiple Litter-Robots from one open-source web app — a full replacemen
 - **Box colors.** Give each physical box a color (black, white, and six more). It shows as the card's left border and as the ring around that box's dots on the graph.
 - **Prometheus metrics + Grafana dashboard.** A hand-rolled `/api/metrics` endpoint exposes everything worth graphing — visits, weights, drawer levels, anomalies, WiFi, cycles — with a Grafana dashboard to match.
 
-![Grafana dashboard](grafana-dashboard.png)
+
 
 ## Screenshots
 
 - `kitty-crapper.png` — the main dashboard (replace with your own screenshot; blur or remove any robot serials first).
-- `grafana-dashboard.png` — the Grafana dashboard.
+
 
 ## Quick start
 
